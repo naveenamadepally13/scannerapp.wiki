@@ -114,7 +114,7 @@ Following are the validations added in the application
 
 2.created scanner page and implemented ionic cordova barcode plugin.
 
-3.saving and retrieving the barcode results in firebase.
+3.saving and retrieving the barcode results using firebase.
 
 4.Documentation.
 
