@@ -86,54 +86,26 @@ Below is the scanner page image.
 
 **Type Script Code:**
 
-![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code1.PNG)
 
-![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code2.PNG)
-
-![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code3.PNG)
-
-![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/code4.PNG)
 
 **HTML Code**
-![](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/html.PNG)
 
-![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.11%20PM.png)
 
-![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.21%20PM.png)
 
-![htmlcode](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.33.28%20PM.png)
-
-**Unit testing using Jasmine and Karma**
-
-We have performed unit testing on some of the features of the application using Jasmine and Karma. Below is the screenshot of test cases:
-
-![test case](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.27.42%20PM.png)
-
-![test case](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%2011.27.55%20PM.png)
 
 **Input:**
 
-we need to paste the url of any selected image, next the image gets displayed there, this image is now analysed by google vision API by clicking the analyse button.
-
-![home](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home2.PNG)
 
 **Output:**
 
 Below is the output.
 
-![logoandtext](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home3.PNG)
 
-![textanalysed](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home4.PNG)
 
 **Validation:**
 
 Following are the validations added in the application
 
-![val1](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.00.41%20PM.png)
-
-![val2](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.14%20PM.png)
-
-![val3](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/Screen%20Shot%202019-02-23%20at%209.01.34%20PM.png)
 
 
 **Conclusion:**
