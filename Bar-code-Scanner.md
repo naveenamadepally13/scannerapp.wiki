@@ -38,23 +38,19 @@ In order to create a Ionic Application we have followed below steps:
 6. In order to run the ionic project on browser run the command: ionic serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
 7. In order to run the app in emulator run below commands:
 
-**ionic cordova platform add android**
+   **ionic cordova platform add android**
 
-**ionic build android**
+   **ionic build android**
 
-**ionic cordova run android**
+   **ionic cordova run android**
 
 8. Barcode scanning requires camera feature. So the app has to be installed on the mobile too.
 
 9. For storing the data google firebase is used. Installed goggle firebase by running the below commands:
+   **npminstall firebase  angularfire2 --save**
 
-**npminstall firebase  angularfire2 --save**
-
-After registering and account we need add configurations with registered API key.
-These configurations are added in ** app.module.ts file in const config{} object.**
+We have created an account on Firebase and from Firebase console we get the configurations with registered API key. These configurations are added in **app.module.ts** file in const config{} object.
 It is initialized in app.module.ts file as follows **AngularFireModule.initializeApp(config)]**
-
-
 
 **UI Design:**
 
@@ -62,19 +58,19 @@ The application is divide into 3 main pages:
 
 **1. Register:**
 
-This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in in google firebase and user will be redirected to login page.
+This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in in google Firebase real time database and user will be redirected to login page.
 
 ![Register](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/register.PNG)
 
 **2. Login**
 
-This is the landing page of the app, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password.We are using the google firbase for authenticating the logged in details. Once user enters correct email address and password he will be redirected to scanner page. 
+This is the landing page of the app, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using the google Firebase for authenticating the logged in details. Once user enters correct user name and password he will be redirected to scanner page. 
 
 ![Login](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/login.PNG)
 
 **3. Scanner Page:**
 
-Once the user logins it redirects to scanner page.In this page we have used Ionic cordova barcode scanner plugin.This will let the users to scan the barcodes and display the data in it.
+Once the user logs in it redirects to scanner page. In this page we have used Ionic cordova barcode scanner plugin. This will let the users to scan the barcodes and display the data in it.
 
 Installed barcode plugin using **npm install --save @ionic-native/barcode-scanner**.
 
@@ -112,9 +108,9 @@ Following are the validations added in the application
 
 1.Setup the ionic project.
 
-2.created scanner page and implemented ionic cordova barcode plugin.
+2.Created scanner page and implemented ionic cordova barcode plugin.
 
-3.saving and retrieving the barcode results using firebase.
+3.Saving and retrieving the barcode results using firebase.
 
 4.Documentation.
 
@@ -126,10 +122,12 @@ Following are the validations added in the application
 
 3.Saving registration details in firebase.
 
-4.Validating login with firebase.
+4.Validating logged in user with firebase.
+
+6.Created service to store loggedin user's details.
 
 5.Documentation.
 
 **Conclusion:**
 
-While working on this assignment we learned a lot about ionic app, mobile app development and testing using Jasmine and Karma
+While working on this assignment we learned a lot about ionic app, mobile app development and data storage in Firebase
