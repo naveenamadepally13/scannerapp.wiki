@@ -106,7 +106,21 @@ Below is the output.
 
 Following are the validations added in the application
 
+**Contribution**
 
+**Naveena Madepally -17**
+
+1.Setup the ionic project.
+2.created scanner page and implemented ionic cordova barcode plugin.
+3.saving and retrieving the barcode results in firebase.
+4.Documentation.
+
+**Neha Navgale - 19**
+1.Created and implemented login and registration pages.
+2.Added firebase configuration.
+3.Saving registration details in firebase.
+4.Validating login with firebase.
+5.Documentation.
 
 **Conclusion:**
 
