@@ -47,7 +47,7 @@ In order to create a Ionic Application we have followed below steps:
 8. Barcode scanning requires camera feature. So the app has to be installed on the mobile too.
 
 9. For storing the data google firebase is used. Installed goggle firebase by running the below commands:
-   **npminstall firebase  angularfire2 --save**
+   **npm install firebase  angularfire2 --save**
 
 We have created an account on Firebase and from Firebase console we get the configurations with registered API key. These configurations are added in **app.module.ts** file in const config{} object.
 It is initialized in app.module.ts file as follows **AngularFireModule.initializeApp(config)]**
@@ -80,35 +80,61 @@ Below is the scanner page image.
 
 <img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
 
+**Firebase:**
+
+![firebase](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/firebase.png)
+
 **Type Script Code:**
 
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts2.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_ts2.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_ts.png" width="300" height="500">
+**Login Page:**
+
+![Login](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts.png)
+
+![Login2](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts2.png)
+
+**Registration Page:**
+
+![Registration1](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_ts2.png)
+
+![Registration2](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_ts2.png)
+
+**Scanner Page:**
+
+![Scanner1](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_ts.png)
 
 **HTML Code**
 
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_html.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_html.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_html.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_css.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_css.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_css.png" width="300" height="500">
+**Login Page:**
+
+![Login](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_html.png)
+![css](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_css.png)
+
+**Registration Page:**
+
+![html](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_html.png)
+![css](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_css.png)
+
+**Scanner Page:**
+
+![scanner](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_html.png)
+
+![css](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_css.png)
 
 **Input:**
 
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/input.png" width="300" height="500">
 
 **Output:**
 
-Below is the output.
-
-
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/Output.png" width="300" height="500">
 
 **Validation:**
 
 Following are the validations added in the application
+
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation1.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation2.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation3.png" width="300" height="500">
 
 **Contribution**
 
