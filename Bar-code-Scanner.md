@@ -82,7 +82,14 @@ Below is the scanner page image.
 
 **Firebase:**
 
+Firebase Config:
+
+![config](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/config.png)
+
+Real time database:
+
 ![firebase](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/firebase.png)
+![firebase](https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/firebase2.png)
 
 **Type Script Code:**
 
