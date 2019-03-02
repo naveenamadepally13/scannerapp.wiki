@@ -139,11 +139,11 @@ Real time database:
 
 Following are the validations added in the application
 
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation1.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation1.png" width="400" height="500">
 
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation2.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation2.png" width="400" height="500">
 
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation3.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/validation3.png" width="400" height="500">
 
 **Contribution**
 
