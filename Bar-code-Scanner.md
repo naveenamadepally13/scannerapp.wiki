@@ -82,15 +82,20 @@ Below is the scanner page image.
 
 **Type Script Code:**
 
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_ts2.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_ts2.png" width="300" height="500">
 <img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
-<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_ts.png" width="300" height="500">
 
 **HTML Code**
 
-
-
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_html.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_html.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_html.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/login_css.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/registration_css.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner_css.png" width="300" height="500">
 
 **Input:**
 
