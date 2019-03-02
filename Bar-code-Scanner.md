@@ -60,13 +60,13 @@ The application is divide into 3 main pages:
 
 This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in in google Firebase real time database and user will be redirected to login page.
 
-![Register](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/register.PNG)
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/Registration.png" width="300" height="500">
 
 **2. Login**
 
 This is the landing page of the app, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using the google Firebase for authenticating the logged in details. Once user enters correct user name and password he will be redirected to scanner page. 
 
-![Login](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/login.PNG)
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/Login.png" width="300" height="500">
 
 **3. Scanner Page:**
 
@@ -78,11 +78,14 @@ Imported it in app.module.ts and scanner.page.ts as **import { BarcodeScanner } 
 
 Below is the scanner page image.
 
-![home](https://github.com/naveenamadepally13/ionicApplication/blob/master/Screenshots/home%201.PNG)
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
 
 **Type Script Code:**
 
-
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
+<img src="https://github.com/naveenamadepally13/scannerapp/blob/master/Screenshots/scanner.png" width="300" height="500">
 
 **HTML Code**
 
